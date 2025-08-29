@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Unit Converter</h1>
+        <p class="description">Convert between different units of measurement</p>
+
+        <div class="category-selector">
+            <button class="category-btn length active" data-category="length">
+                <i class="fas fa-ruler"></i> Length
+            </button>
+            <button class="category-btn weight" data-category="weight">
+                <i class="fas fa-weight-scale"></i> Weight
+            </button>
+            <button class="category-btn temperature" data-category="temperature">
+                <i class="fas fa-temperature-high"></i> Temperature
+            </button>
+            <button class="category-btn area" data-category="area">
+                <i class="fas fa-vector-square"></i> Area
+            </button>
+            <button class="category-btn volume" data-category="volume">
+                <i class="fas fa-wine-glass"></i> Volume
+            </button>
+        </div>
+
+        <div class="converter-box">
+            <div class="conversion-area">
+                <div class="input-group">
+                    <label for="from-value">From</label>
+                    <input type="number" id="from-value" placeholder="Enter value" value="1" step="any">
+                </div>
+
+                <div class="equals">=</div>
+
+                <div class="input-group">
+                    <label for="to-value">To</label>
+                    <input type="number" id="to-value" placeholder="Result" readonly>
+                </div>
+            </div>
+
+            <div class="conversion-area">
+                <div class="input-group">
+                    <label for="from-unit">From Unit</label>
+                    <select id="from-unit"></select>
+                </div>
+
+                <div>
+                    <button class="swap-btn" id="swap-btn">
+                        <i class="fas fa-exchange-alt"></i> Swap
+                    </button>
+                </div>
+
+                <div class="input-group">
+                    <label for="to-unit">To Unit</label>
+                    <select id="to-unit"></select>
+                </div>
+            </div>
+        </div>
+
+        <p class="footer">Convert between different measurement units with ease</p>
+    </div>
+
+<script src="script.js"></script>
+
+<footer>
+  <p>© 2025 Password Generator | Made with ❤️ by Bhushan Gavhane</p>
+</footer>
+
+</body>
+
+</html>
